@@ -1,6 +1,5 @@
 # Week 2 — Prepare the Data
 
-**YUVA Machine Learning Winter Internship · Week 2 submission**
 
 Take the raw Titanic passenger data and turn it into something a model can learn from: no blanks, no text columns, no wildly different scales — and a separate test set that stays unseen until the end.
 
